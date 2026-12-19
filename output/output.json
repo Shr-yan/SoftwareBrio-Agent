@@ -1,8 +1,8 @@
 [
   {
     "domain": "postman.com",
-    "company_overview": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streams collaboration so you can create better APIs—faster.",
-    "target_audience_icp": "Developers and engineering teams that build, test, and manage APIs across the software development lifecycle.",
+    "company_overview": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.",
+    "target_audience_icp": "Developers and engineering teams that design, test, secure, and manage APIs across the software development lifecycle.",
     "contact_emails": [
       "info-jp@postman.com",
       "info@postman.com"
@@ -24,7 +24,7 @@
         "linkedin_url": null
       }
     ],
-    "data_confidence_score": 0.9,
+    "data_confidence_score": 0.85,
     "pages_crawled": [
       "https://postman.com",
       "https://postman.com/company/about-postman",
@@ -33,56 +33,52 @@
       "https://postman.com/company/press-media"
     ],
     "errors": [],
-    "prompt_tokens": 3356,
-    "completion_tokens": 678,
-    "estimated_cost_usd": 0.002516
+    "prompt_tokens": 3425,
+    "completion_tokens": 615,
+    "estimated_cost_usd": 0.002507
   },
   {
     "domain": "supabase.com",
-    "company_overview": "Supabase is the Postgres development platform, built by developers for developers. Supabase adds auth, realtime, storage, RESTful APIs, and edge functions.",
-    "target_audience_icp": "Developers building web, mobile, or SaaS applications who need a PostgreSQL‑based backend with built‑in authentication, realtime data sync, file storage, and auto‑generated APIs.",
-    "contact_emails": [
-      "abuse@supabase.com",
-      "help-events@supabase.com",
-      "legal@supabase.com",
-      "privacy@supabase.com",
-      "security@supabase.com"
-    ],
-    "key_leadership": [
-      {
-        "name": "Tracy Lane",
-        "role": "General Counsel",
-        "linkedin_url": null
-      }
-    ],
-    "data_confidence_score": 0.8,
+    "company_overview": "Supabase is the Postgres Development Platform that provides a full PostgreSQL database with built‑in authentication, storage, realtime, edge functions, vector search, and instant REST and GraphQL APIs, enabling developers to build production‑ready applications quickly. It offers open‑source tools and integrations for frameworks such as React, Next.js, and Flutter, helping teams accelerate development without managing infrastructure.",
+    "target_audience_icp": "Developers and product teams building web, mobile, or AI applications who need a scalable, open‑source backend with PostgreSQL, authentication, storage, realtime sync, and serverless functions.",
+    "contact_emails": [],
+    "key_leadership": [],
+    "data_confidence_score": 0.75,
     "pages_crawled": [
-      "https://supabase.com",
-      "https://supabase.com/careers",
-      "https://supabase.com/company",
-      "https://supabase.com/contact-us",
-      "https://supabase.com/contact/sales"
+      "https://supabase.com"
     ],
-    "errors": [],
-    "prompt_tokens": 3629,
-    "completion_tokens": 753,
-    "estimated_cost_usd": 0.002736
+    "errors": [
+      "Subpage error (https://supabase.com/careers): TimeoutError",
+      "Subpage error (https://supabase.com/company): TimeoutError",
+      "Subpage error (https://supabase.com/contact-us): TimeoutError",
+      "Subpage error (https://supabase.com/contact/sales): TimeoutError"
+    ],
+    "prompt_tokens": 1928,
+    "completion_tokens": 732,
+    "estimated_cost_usd": 0.001716
   },
   {
     "domain": "vapi.ai",
-    "company_overview": "Vapi provides a platform for building advanced voice AI agents that can be deployed quickly for enterprise use cases. The unified solution handles orchestration, monitoring, and compliance, enabling businesses to create voice‑based customer experiences such as support, lead qualification, and appointment scheduling.",
-    "target_audience_icp": "Enterprises and developer teams building voice‑enabled applications, including contact centers, SaaS platforms, and product teams that need scalable, compliant voice AI agents.",
+    "company_overview": "Vapi offers a platform that enables enterprises and developers to build, deploy, and manage advanced voice AI agents for use cases such as customer support, lead qualification, and appointment scheduling. The service provides real‑time monitoring, orchestration, enterprise‑grade compliance, and scalable infrastructure to deliver low‑latency, high‑volume voice interactions.",
+    "target_audience_icp": "Enterprises and developer teams building voice AI agents for customer support, lead qualification, appointment scheduling, and other conversational use cases that require scalable, compliant, and real‑time voice automation.",
     "contact_emails": [],
-    "key_leadership": [],
+    "key_leadership": [
+      {
+        "name": "Jason Mitura",
+        "role": "VP of Software Development",
+        "linkedin_url": null
+      }
+    ],
     "data_confidence_score": 0.7,
     "pages_crawled": [
       "https://vapi.ai",
-      "https://vapi.ai/careers",
       "https://vapi.ai/pricing"
     ],
-    "errors": [],
-    "prompt_tokens": 2616,
-    "completion_tokens": 783,
-    "estimated_cost_usd": 0.002162
+    "errors": [
+      "Subpage error (https://vapi.ai/careers): TimeoutError"
+    ],
+    "prompt_tokens": 2065,
+    "completion_tokens": 611,
+    "estimated_cost_usd": 0.001701
   }
 ]
