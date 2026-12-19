@@ -16,7 +16,6 @@ lead-enrichment-agent/
 ├── main.py
 ├── requirements.txt
 ├── README.md
-├── .env.example
 ├── .gitignore
 ├── src/
 │   ├── __init__.py
